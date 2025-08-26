@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Christening Invitation – Fast One Theme</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Envelope screen -->
+  <div id="envelope-screen">
+    <div class="envelope">
+      <div class="flap" id="flap"></div>
+      <button class="open-btn" onclick="openInvite()">Open Invitation</button>
+    </div>
+  </div>
+
+  <!-- Main invitation -->
+  <div class="wrap" id="invite">
+    <div class="card">
+      <header>
+        <div class="kicker">🏁 Start Your Engines</div>
+        <h1>You're invited to the Christening of <span style="color:var(--primary)">AMADEUS JESIAH M. MACARAEG</span></h1>
+        <div class="sub">A simple, speedy-themed celebration with a fun race-track twist.</div>
+      </header>
+      <section class="track-area">
+  <svg class="svg-wrap" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <!-- Oval race track -->
+      <path id="ovalPath" d="M 100,200 a 220,120 0 1,0 440,0 a 220,120 0 1,0 -440,0" />
+    </defs>
+
+    <!-- Track -->
+    <use href="#ovalPath" fill="#2e2e2e" stroke="#111" stroke-width="2" />
+    <use href="#ovalPath" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="18 14" opacity="0.75" />
+
+    <!-- Car image moving around the track -->
+    <g>
+      <image href="733957cc-793f-4045-8378-3a6d376c0575.png" width="60" height="30" x="-30" y="-15">
+        <animateMotion dur="8s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#ovalPath" />
+        </animateMotion>
+      </image>
+    </g>
+  </svg>
+  </section>
+
+
+      <section class="details">
+        <div class="row">
+          <div class="badge">👶 Baby: <span class="muted">AMADEUS JESIAH M. MACARAEG</span></div>
+          <div class="badge">📅 Date: <span class="muted">October 04, 2025</span></div>
+          <div class="badge">⏰ Time: <span class="muted">10:00 AM</span></div>
+          <div class="badge">📍 Venue: <span class="muted">St. John Paul II Parish</span></div>
+        </div>
+        <div class="row">
+          <div class="badge">🎉 Reception: <span class="muted">Camia St. Palimbo Caarosipan, Camiling, Tarlac</span></div>
+          <div class="badge">🎁 Dress code: <span class="muted">Casual w/ a touch of checkers</span></div>
+        </div>
+        <div class="footer">We’d be thrilled to race into this milestone with you! 🏎️💨</div>
+        <div class="rsvp">
+          <a class="btn" href="#" target="_blank">RECEIVED</a>
+          <a class="btn alt" href="#">BACK</a>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="index.js">
+  </script>
+</body>
+</html>
